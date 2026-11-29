@@ -1,0 +1,7 @@
+{
+  "appId": "com.wolse.fitness",
+  "appName": "Wolsefitness",
+  "webDir": "www",
+  "backgroundColor": "#0a0a0a",
+  "server": { "androidScheme": "https" }
+}
